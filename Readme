@@ -1,0 +1,36 @@
+\*\* Récupérer les couleurs dans une site web
+ColorPick Eyedropper : plugin chrome
+
+\*\* Règle pour mesurer en px
+Ruler measurement : plugin chrome
+
+\*\* Récupérer les police d'une texte dans une site web
+WhatFont : plugin chrome
+
+\*\* Dit toutes les technos qui est utilisé
+Wappalyzer - Technology profiler : plugin chrome
+
+\*\* Change les icones des fichiers à droite de l'écran
+Material Icon Theme : plugin VSCode
+
+\*\* Pour utiliser à changer les couleurs des textes
+One dark pro : plugin VSCode
+Color theme dans options
+
+\*\* Renommer les deux intitulé d'une balise en même temps
+Auto rename Tag : Plugin VSCode
+
+\*\* Permet de voir en temps réel le changement fait dans le code
+Live Server : Plugin VSCode
+
+\*\* Formater le code
+Prettier : Plugin VSCode
+
+- Format Document With...
+- Config default formatter
+  \*\* A la ligne si on réduit la fenêtre de la VSCode
+  Wrap dans option off en on
+
+\*\* Font windows
+Option font
+Tapez font dans la barre de recherche de windows après insérer dans l'option font de VSCode
